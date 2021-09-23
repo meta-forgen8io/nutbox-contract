@@ -14,6 +14,7 @@ contract Executor is AccessControl, IExecutor {
 
     address registryHub;
     address bridge;
+    string version = "executor:version 1.0";
 
     modifier onlyAdmin() {
         require(hasRole(DEFAULT_ADMIN_ROLE, msg.sender), "Sender is not admin");
